@@ -86,7 +86,7 @@ src/main/java/com/ecom/user/
 ```bash
 cp .env.example .env
 docker compose up -d postgres-user
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 A API estará disponível em `http://localhost:3007`.
@@ -108,7 +108,7 @@ A API estará disponível em `http://localhost:3007`.
 ## Testes
 
 ```bash
-./mvnw test
+mvn test
 ```
 
 **11 cenários:**
